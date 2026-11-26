@@ -1,0 +1,53 @@
+Attribution & Legal Notes
+=========================
+
+License
+-------
+
+The source code in this repository is licensed under the GNU General Public
+License v3.0 (see LICENSE), while preserving upstream attributions and
+third-party license terms described below.
+
+Origin
+------
+
+This is the extracted omp-cef integration layer of the SA-MP Mobile Android
+client. The code was originally developed inside:
+
+    https://github.com/XiaoNiaoa/samp-mobile
+
+and is maintained here as a standalone reference implementation so that other
+open.mp / SA-MP Android clients can port it. The parent project itself branched
+from "Alyn SA-MP Mobile" (v17.x):
+
+    https://github.com/Fiki-io/Alyn-Samp-Mobile
+
+Protocol Reference
+------------------
+
+The wire protocol, event names and `window.cef` JavaScript surface implemented
+here follow the omp-cef project (MIT License):
+
+    https://github.com/aurora-mp/omp-cef
+
+This repository does not contain any omp-cef server plugin code; only the
+Android-side client implementation that speaks the same protocol.
+
+This repository deliberately does NOT ship:
+
+  * Chromium / CEF binaries. On Android the page surface is rendered by the
+    system WebView, so no embedded browser engine is redistributed.
+  * Any Rockstar Games binary, game data or commercial font.
+
+Bundled Third-Party Components (native/Cef/thirdparty)
+------------------------------------------------------
+
+  * KCP (ikcp.c/ikcp.h) — MIT License (Copyright © skywind3000)
+  * PicoSHA2 (picosha2.h) — MIT License (Copyright © 2017 okdshin)
+  * BLAKE2 reference implementation (blake2*.h, blake2b-ref.c)
+    — CC0-1.0 / Apache-2.0 (Copyright © 2012 Samuel Neves)
+  * tiny-AES-c (aes.c/aes.h) — Unlicense (Public Domain)
+  * TweetNaCl (tweetnacl.c/tweetnacl.h) — Public Domain
+
+These files are vendored verbatim from their upstream projects; only the
+directory layout differs.

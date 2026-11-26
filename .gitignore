@@ -1,0 +1,27 @@
+# --- Build outputs -------------------------------------------------------
+build/
+app/build/
+.cxx/
+app/.cxx/
+obj/
+out/
+*.o
+*.a
+*.so
+*.apk
+*.class
+*.jar
+
+# --- IDE / local environment --------------------------------------------
+.idea/
+*.iml
+.vscode/
+local.properties
+
+# --- OS ------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# standalone core build
+build-core/

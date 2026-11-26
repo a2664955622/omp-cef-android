@@ -1,0 +1,23 @@
+# Normalize every text file to LF. This repo ships shell scripts and Python
+# tools that are executed on macOS/Linux/Android hosts; a CRLF checkout breaks
+# them with "$'\r': command not found".
+* text=auto eol=lf
+
+*.sh    text eol=lf
+*.py    text eol=lf
+*.c     text eol=lf
+*.h     text eol=lf
+*.cpp   text eol=lf
+*.java  text eol=lf
+*.md    text eol=lf
+*.xml   text eol=lf
+*.cmake text eol=lf
+*.txt   text eol=lf
+CMakeLists.txt text eol=lf
+
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+
+*.png   binary
+*.jpg   binary
+*.pak   binary
