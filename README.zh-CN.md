@@ -124,6 +124,7 @@ python3 tools/engine/prepare_gtasa.py --apk dist/gtasa_2.10_arm32.apk dist/gtasa
 ### 3. 装入本 CEF 层
 
 ```bash
+cd ..                                # 与 samp-mobile 检出目录同级
 git clone https://github.com/a2664955622/omp-cef-android.git
 cd samp-mobile
 bash ../omp-cef-android/scripts/install-into-samp-mobile.sh . --force

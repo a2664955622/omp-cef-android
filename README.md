@@ -130,6 +130,7 @@ Run this **once**, not once per APK.
 ### 3. Install this CEF layer
 
 ```bash
+cd ..                                # next to the samp-mobile checkout
 git clone https://github.com/a2664955622/omp-cef-android.git
 cd samp-mobile
 bash ../omp-cef-android/scripts/install-into-samp-mobile.sh . --force
